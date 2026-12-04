@@ -1,0 +1,17 @@
+name = "cloudflare-html-rewrite-example"
+main = "src/index.ts"
+compatibility_date = "2023-12-18"
+
+workers_dev = false
+
+[vars]
+ENVIRONMENT = "production"
+
+[env.dev]
+workers_dev = true
+
+[env.dev.vars]
+ENVIRONMENT = "development"
+
+# SHOP_URL value should use canonical www/non-www form to avoid redirects
+SHOP_URL = "https://classic.shoptet.cz/"
